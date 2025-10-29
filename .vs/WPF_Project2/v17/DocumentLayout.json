@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Test_C#\\WPF_Project2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71D6EC4B-9EB9-429E-A2FE-BA1848AC2805}|WPF_Project2\\WPF_Project2.csproj|c:\\test_c#\\wpf_project2\\wpf_project2\\battery.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D6EC4B-9EB9-429E-A2FE-BA1848AC2805}|WPF_Project2\\WPF_Project2.csproj|solutionrelative:wpf_project2\\battery.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D6EC4B-9EB9-429E-A2FE-BA1848AC2805}|WPF_Project2\\WPF_Project2.csproj|c:\\test_c#\\wpf_project2\\wpf_project2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D6EC4B-9EB9-429E-A2FE-BA1848AC2805}|WPF_Project2\\WPF_Project2.csproj|solutionrelative:wpf_project2\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D6EC4B-9EB9-429E-A2FE-BA1848AC2805}|WPF_Project2\\WPF_Project2.csproj|c:\\test_c#\\wpf_project2\\wpf_project2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{71D6EC4B-9EB9-429E-A2FE-BA1848AC2805}|WPF_Project2\\WPF_Project2.csproj|solutionrelative:wpf_project2\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D6EC4B-9EB9-429E-A2FE-BA1848AC2805}|WPF_Project2\\WPF_Project2.csproj|c:\\test_c#\\wpf_project2\\wpf_project2\\battery.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{71D6EC4B-9EB9-429E-A2FE-BA1848AC2805}|WPF_Project2\\WPF_Project2.csproj|solutionrelative:wpf_project2\\battery.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 348,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Battery.xaml.cs",
+              "DocumentMoniker": "C:\\Test_C#\\WPF_Project2\\WPF_Project2\\Battery.xaml.cs",
+              "RelativeDocumentMoniker": "WPF_Project2\\Battery.xaml.cs",
+              "ToolTip": "C:\\Test_C#\\WPF_Project2\\WPF_Project2\\Battery.xaml.cs",
+              "RelativeToolTip": "WPF_Project2\\Battery.xaml.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAIwJAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T00:28:43.708Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Battery.xaml",
+              "DocumentMoniker": "C:\\Test_C#\\WPF_Project2\\WPF_Project2\\Battery.xaml",
+              "RelativeDocumentMoniker": "WPF_Project2\\Battery.xaml",
+              "ToolTip": "C:\\Test_C#\\WPF_Project2\\WPF_Project2\\Battery.xaml",
+              "RelativeToolTip": "WPF_Project2\\Battery.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T00:28:40.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Test_C#\\WPF_Project2\\WPF_Project2\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WPF_Project2\\MainWindow.xaml",
+              "ToolTip": "C:\\Test_C#\\WPF_Project2\\WPF_Project2\\MainWindow.xaml",
+              "RelativeToolTip": "WPF_Project2\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T00:26:10.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Test_C#\\WPF_Project2\\WPF_Project2\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WPF_Project2\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Test_C#\\WPF_Project2\\WPF_Project2\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WPF_Project2\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAowBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T02:34:24.201Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
