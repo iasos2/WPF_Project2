@@ -21,3 +21,4 @@ C:\Test_C#\WPF_Project2\WPF_Project2\obj\Debug\net8.0-windows\WPF_Project2.pdb
 C:\Test_C#\WPF_Project2\WPF_Project2\obj\Debug\net8.0-windows\WPF_Project2.genruntimeconfig.cache
 C:\Test_C#\WPF_Project2\WPF_Project2\obj\Debug\net8.0-windows\ref\WPF_Project2.dll
 C:\Test_C#\WPF_Project2\WPF_Project2\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Test_C#\WPF_Project2\WPF_Project2\obj\Debug\net8.0-windows\WPF_Project2.sourcelink.json

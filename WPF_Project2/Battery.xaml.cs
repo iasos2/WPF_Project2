@@ -1,5 +1,4 @@
-﻿using System;
-using System.Windows;
+﻿using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media;
 using System.Windows.Shapes;
@@ -34,12 +33,10 @@ namespace WPF_Project2
             if (isImageVisible)
             {
                 energy_image.Opacity = 0.2; // => 투명도 조절
-                //energy_image.Visibility = Visibility.Collapsed; //// => 사라지고 나타나게 
             }
             else
             {
                 energy_image.Opacity = 0.7;
-                //energy_image.Visibility = Visibility.Visible;
             }
             isImageVisible = !isImageVisible;
         }
@@ -49,16 +46,17 @@ namespace WPF_Project2
             if (!IsCharging)
                 return; // 충전 중이 아닐 땐 아무것도 안함
 
-            if (BatteryLevel < 100) // 99까지 1퍼씩 증가
+            if (BatteryLevel < 100) // 99까지 
             {
-                BatteryLevel += 1;
-                energy_image.Visibility = Visibility.Visible;
+                BatteryLevel += 1; // 배터리 1씩 올라감
+                energy_image.Visibility = Visibility.Visible; // 이미지 나타나게 함
             }
             else 
             {
                 chargeTimer.Stop(); // 100%가 되면 타이머 정지
                 energy_image.Visibility= Visibility.Collapsed; // => 숨김
-                blinkTimer.Stop();
+                blinkTimer.Stop(); // 깜빡이 타이머도 정지
+                
 
             }
         }
@@ -76,7 +74,7 @@ namespace WPF_Project2
 
         private static void BatteryLevelChanged(DependencyObject d, DependencyPropertyChangedEventArgs e) // 콜백 함수
         { // BatteryLevel 값이 바뀔 때마다 WPF가 자동으로 호출해주는 메서드
-            Battery battery = (Battery)d;
+            Battery battery = (Battery)d; 
             battery.UpdateBatteryBlocks((int)e.NewValue);
         }
 
@@ -102,19 +100,19 @@ namespace WPF_Project2
             else
                 battery.StopChargingAnimation(); // => 타이머 정지
         }
-        private void StartChargingAnimation()
+        private void StartChargingAnimation() // 배터리 차는 애니메이션
         {
             chargeTimer.Start();
-            blinkTimer.Start();
+            blinkTimer.Start(); 
         }
-        private void StopChargingAnimation()
+        private void StopChargingAnimation() // 애니메이션 멈춤
         {
             chargeTimer.Stop();
             blinkTimer.Stop();
             energy_image.Visibility = Visibility.Collapsed;
         }
 
-        private void UpdateBatteryBlocks(int level)
+        private void UpdateBatteryBlocks(int level) // 배터리 차는 로직
         {
             Rectangle[] Blocks = { Block1, Block2, Block3, Block4, Block5, Block6, Block7 };
 
@@ -123,41 +121,36 @@ namespace WPF_Project2
 
             for (int i = 0; i < blocksNum; i++)
             {
-                double blockMax = (i + 1) * percentBlock; 
+                double blockMinThreshold = (i + 1) * percentBlock; 
 
-                if (level >= blockMax) 
+                if (level >= blockMinThreshold) // blockMinThreshold =  이 블록이 채워지려면 최소 몇 퍼센트가 필요한지
                 {
                     // 전체 BatteryLevel 기준 색상
-                    if (level <= 33)
-                        Blocks[i].Fill = new LinearGradientBrush(new GradientStopCollection
+                    if (level <= 33) Blocks[i].Fill = new LinearGradientBrush(new GradientStopCollection
                      {
                          new GradientStop((Color)ColorConverter.ConvertFromString("#FF360808"), 0),
                          new GradientStop((Color)ColorConverter.ConvertFromString("#FFEE5555"), 0.5), // 0~33% RED
                          new GradientStop((Color)ColorConverter.ConvertFromString("#FF360808"), 1)
                      },
-                             new Point(0, 0),
-                             new Point(0, 1));
+                             new Point(0, 0), new Point(0, 1));
 
-                    else if (level <= 66)
-                        Blocks[i].Fill = new LinearGradientBrush(new GradientStopCollection
+                    else if (level <= 66) Blocks[i].Fill = new LinearGradientBrush(new GradientStopCollection
                      {
                          new GradientStop((Color)ColorConverter.ConvertFromString("#FF272105"), 0),
                          new GradientStop((Color)ColorConverter.ConvertFromString("#FFF3E35A"), 0.5), // 34%~66% YELLOW
                          new GradientStop((Color)ColorConverter.ConvertFromString("#FF272105"), 1)
                      },
-                               new Point(0, 0),
-                               new Point(0, 1));
+                             new Point(0, 0), new Point(0, 1));
 
                     else
                         Blocks[i].Fill = new LinearGradientBrush(new GradientStopCollection
-                        {
-                            new GradientStop((Color)ColorConverter.ConvertFromString("#FF082608"), 0),
-                            new GradientStop((Color)ColorConverter.ConvertFromString("#FF66CC66"), 0.5), // 67%~100% GREEN
-                            new GradientStop((Color)ColorConverter.ConvertFromString("#FF082608"), 1)
-                        },
+                     {
+                         new GradientStop((Color)ColorConverter.ConvertFromString("#FF082608"), 0),
+                         new GradientStop((Color)ColorConverter.ConvertFromString("#FF66CC66"), 0.5), // 67%~100% GREEN
+                         new GradientStop((Color)ColorConverter.ConvertFromString("#FF082608"), 1)
+                     },
                             new Point(0, 0),
-                            new Point(0, 1)
-                        );
+                            new Point(0, 1));
                 }
             }
             percent_label.Content = $"{level}%"; // 퍼센트 나타내는 라벨

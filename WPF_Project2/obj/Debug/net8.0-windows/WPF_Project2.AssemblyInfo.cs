@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WPF_Project2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+407aa5b191f1e1cc36bf845d842914062451bc2c")]
 [assembly: System.Reflection.AssemblyProductAttribute("WPF_Project2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WPF_Project2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
